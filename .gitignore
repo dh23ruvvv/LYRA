@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Environment & secrets
+.env
+!.env.example
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Build output
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PWA generated
+dev-dist/
